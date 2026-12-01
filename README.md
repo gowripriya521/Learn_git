@@ -1,23 +1,22 @@
 # 👨‍💼 Employee Management REST API – Flask & SQLModel
 
-\<p align="center">
-&#x20; \<b>Python • Flask • SQLModel • Database Management • REST API\</b>
-\</p>
+<p align="center">
+  <b>Python • Flask • SQLModel • Database Management • REST API</b>
+</p>
 
-\<p align="center">
-&#x20; A hands-on Employee Management application demonstrating REST API development, SQLModel ORM, database operations, and SQL query practice using Python and Flask.
-\</p>
+<p align="center">
+  A hands-on Employee Management application demonstrating REST API development, SQLModel ORM, database operations, and SQL query practice using Python and Flask.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/Flask-REST%20API-black?logo=flask](https://img.shields.io/badge/Flask-REST%20API-black?logo=flask)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLModel-ORM-green](https://img.shields.io/badge/SQLModel-ORM-green)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-Database-orange](https://img.shields.io/badge/SQL-Database-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning-success](https://img.shields.io/badge/Status-Learning-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Flask-REST%20API-black?logo=flask" />
+  <img src="https://img.shields.io/badge/SQLModel-ORM-green" />
+  <img src="https://img.shields.io/badge/SQL-Database-orange" />
+  <img src="https://img.shields.io/badge/Status-Learning-success" />
+</p>
 
 ---
-
 ## 📌 About the Project
 
 **Employee Management REST API** is a Python backend development project built using the Flask framework and SQLModel ORM.
